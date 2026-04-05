@@ -1,0 +1,21 @@
+OrderID,CustomerName,Region,OrderDate,ProductCategory,ProductName,Sales,Profit,Margin
+CA-2023-1000,Bob Jones,East,2023-05-21,Furniture,Office Chair,225.58,17.06,7.56
+CA-2023-1001,Ivan Lee,East,2023-08-05,Furniture,Office Chair,184.33,19.94,10.82
+CA-2023-1002,Judy Chen,East,2023-10-15,Furniture,Bookcase,684.9,127.55,18.62
+CA-2023-1003,David Lee,South,2023-05-23,Furniture,Office Chair,728.33,98.37,13.51
+CA-2023-1004,Charlie Ray,West,2023-06-22,Furniture,Office Chair,441.93,61.76,13.98
+CA-2023-1005,Frank Hall,Central,2023-01-23,Office Supplies,Pens,582.61,170.87,29.33
+CA-2023-1006,Grace Kim,East,2023-10-10,Technology,Printer,656.67,174.3,26.54
+CA-2023-1007,Judy Chen,West,2023-02-05,Furniture,Bookcase,305.11,37.33,12.23
+CA-2023-1008,Bob Jones,West,2023-02-21,Technology,Monitor,508.07,131.35,25.85
+CA-2023-1009,Charlie Ray,Central,2023-07-01,Furniture,Bookcase,340.28,96.7,28.42
+CA-2023-1010,Bob Jones,West,2023-10-01,Office Supplies,Paper,247.06,35.79,14.49
+CA-2023-1011,Ivan Lee,West,2023-06-16,Furniture,Office Chair,839.62,210.96,25.13
+CA-2023-1012,Grace Kim,Central,2023-02-03,Furniture,Bookcase,888.73,114.35,12.87
+CA-2023-1013,Helen Troy,South,2023-08-23,Furniture,Desk,225.67,53.31,23.62
+CA-2023-1014,Ivan Lee,Central,2023-10-27,Technology,Printer,459.46,48.17,10.48
+CA-2023-1015,Charlie Ray,South,2023-02-16,Furniture,Office Chair,237.56,21.38,9.0
+CA-2023-1016,Grace Kim,East,2023-07-17,Technology,Printer,996.51,181.64,18.23
+CA-2023-1017,Ivan Lee,East,2023-02-28,Office Supplies,Stapler,775.79,187.86,24.22
+CA-2023-1018,Frank Hall,East,2023-05-31,Technology,Laptop,508.35,146.64,28.85
+CA-2023-1019,Eva Green,West,2023-09-17,Furniture,Bookcase,368.6,77.31,20.97

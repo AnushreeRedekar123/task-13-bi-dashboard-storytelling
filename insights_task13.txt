@@ -1,0 +1,9 @@
+Insights Summary:
+
+1. The highest performing region in terms of total sales is: East.
+2. The top-selling product category is: Furniture.
+3. The best-selling individual product is: Office Chair.
+
+Overall Total Sales: ₹10,205.16
+Overall Total Profit: ₹2,012.64
+Average Margin: 18.74%
